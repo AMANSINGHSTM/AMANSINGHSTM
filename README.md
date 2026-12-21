@@ -1,146 +1,147 @@
-<div align="center">
-  <img src="assets/banner.jpg" alt="Aman Kumar — Software Engineer & Frontend Developer" width="100%" />
+ <div align="center">
+  <img src="assets/banner.jpg" alt="Aman Kumar — Software Engineer" width="100%" />
 </div>
 
-<br>
+<br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/aman-kumar-6b78a524b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/aman-kumar-6b78a524b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/AMANSINGHSTM?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/AMANSINGHSTM?style=for-the-badge&logo=github&label=Follow&labelColor=0D1117&color=00C7B7" alt="GitHub Followers" />
+  <a href="https://github.com/AMANSINGHSTM?tab=followers">
+    <img src="https://img.shields.io/github/followers/AMANSINGHSTM?style=for-the-badge&logo=github&label=Follow&labelColor=0D1117&color=00C7B7" alt="GitHub Followers"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AMANSINGHSTM&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0D1117&color=00C7B7" alt="Profile Views" />
   <a href="mailto:amansrgc2021@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <img src="https://img.shields.io/badge/Open%20to%20Frontend%20Roles-Yes-2EA44F?style=for-the-badge" alt="Open to Frontend Roles" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=00C7B7&center=true&vCenter=true&width=780&lines=Hi,+I'm+Aman+Kumar;Software+Engineer+%7C+Frontend+Developer;Angular+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Building+the+RecoLearn+Portal+at+Neurapses" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=00C7B7&center=true&vCenter=true&width=780&lines=Hi,+I'm+Aman+Kumar;Software+Engineer+%7C+Frontend+Developer;Angular+%7C+React+%7C+Next.js+%7C+TypeScript;Building+Modern+Web+Experiences" alt="Typing SVG"/>
 </div>
 
 <p align="center">
-  Software Engineer with <strong>~2 years of experience</strong> building responsive, high-quality web applications.<br/>
-  Currently developing the <strong>RecoLearn Portal</strong> — an enterprise learning &amp; assessment platform — at <strong>Neurapses</strong>.
+  Software Engineer with approximately 2 years of experience building responsive and user-focused web applications.
+  <br/>
+  Currently working on the <strong>RecoLearn Portal</strong> at <strong>Neurapses</strong>, focusing on Angular and TypeScript development.
 </p>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-- 🔭 **Currently working on:** the **RecoLearn Portal**, an enterprise learning & assessment platform.
-- 🎯 **Career goal:** Angular Developer / Frontend Developer / Software Engineer.
-- 💻 **What I do best:** designing reusable component architecture, building responsive UIs, and integrating REST APIs with **Angular + TypeScript**.
-- 🌱 **Currently exploring:** AI-assisted development, the OpenAI API, and prompt engineering.
-- 💬 **Ask me about:** Angular, React, Next.js, TypeScript, UI/UX, and frontend performance.
-- ⚡ **Fun fact:** I enjoy turning complex product requirements into clean, maintainable interfaces.
+- 🔭 **Currently building:** RecoLearn Portal, an enterprise learning and assessment platform.
+- 💼 **Working with:** Angular, TypeScript, JavaScript and modern frontend technologies.
+- 🧩 **Core strengths:** Reusable components, responsive UI development, REST API integration and frontend architecture.
+- 🌱 **Currently learning:** AI-assisted development, OpenAI API and prompt engineering.
+- 💡 **Interested in:** Building scalable applications and solving real-world frontend challenges.
+- 🎯 **Career focus:** Continuously improving my frontend engineering and problem-solving skills.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### At a Glance
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,js,ts,html,css,tailwind,bootstrap&perline=9" alt="Frontend Skills"/>
 
-| Category | Technologies |
-| --- | --- |
-| **Frontend** | Angular, React.js, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Bootstrap, Shadcn/UI |
-| **State Management** | Redux Toolkit, Context API |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB |
-| **Tools & Platforms** | Git, GitHub, GitLab, VS Code, Postman, npm, Yarn, Webpack |
-| **AI** | OpenAI API, AI-Assisted Development, Prompt Engineering |
-
-### Visual
-
-#### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,js,ts,html,css,tailwind,bootstrap&perline=9" alt="Frontend technologies" />
-
-#### 🧠 State Management
+### State Management
 `Redux Toolkit` · `Context API`
 
-#### ⚙️ Backend &amp; Database
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3" alt="Backend and database technologies" />
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3" alt="Backend Skills"/>
 
-#### 🧰 Tools &amp; Platforms
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,npm,yarn,webpack&perline=8" alt="Tools and platforms" />
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,npm,yarn,webpack&perline=8" alt="Development Tools"/>
 
-#### 🤖 AI &amp; Productivity
-<img src="https://skillicons.dev/icons?i=openai&perline=1" alt="OpenAI" /> `AI-Assisted Development` · `Prompt Engineering`
+### AI & Productivity
+<img src="https://skillicons.dev/icons?i=openai&perline=1" alt="AI Tools"/>
+
+`OpenAI API` · `AI-Assisted Development` · `Prompt Engineering`
 
 ---
 
 ## 💼 Professional Experience
 
-### 🏢 Neurapses · Software Engineer / Frontend Developer
-`Jan 2025 – Present`
+### Software Engineer / Frontend Developer | Neurapses
+**January 2025 – Present**
 
-- Develop and maintain frontend features for the **RecoLearn Portal** using **Angular** and **TypeScript**.
-- Build responsive, reusable UI components and integrate **REST APIs** with a focus on performance and UX.
-- Improve UI/UX quality, responsiveness, and accessibility across the platform.
-- Debug, test, and maintain clean frontend code; collaborate with the team through **GitLab**.
+- Developing and maintaining frontend features for the RecoLearn Portal using Angular and TypeScript.
+- Building reusable UI components and responsive layouts to improve consistency across the application.
+- Integrating REST APIs and handling frontend data flows.
+- Improving application usability, UI consistency and responsive behaviour.
+- Debugging issues, maintaining code quality and collaborating through GitLab.
 
-### 💼 JBG Ventures · Frontend Developer Intern
-`Oct 2024 – Dec 2024`
+### Frontend Developer Intern | JBG Ventures
+**October 2024 – December 2024**
 
-- Built responsive user interfaces with **React.js, JavaScript, HTML, and CSS**.
-- Assisted in developing reusable components and integrating REST APIs.
-- Performed debugging and ongoing frontend maintenance.
-
----
-
-## 📂 Featured Projects
-
-| Project | Tech Stack | Highlights |
-| --- | --- | --- |
-| 🎓 **RecoLearn Portal** <br/> `Current · Neurapses` | Angular · TypeScript · REST APIs | Enterprise learning & assessment platform — responsive UI, reusable components, API integration. |
-| 🎧 **Podcast SaaS Platform** | Next.js · TypeScript · Shadcn/UI · Convex · Clerk · OpenAI | Full-stack SaaS app with a modern UI, authentication, and AI-powered features. |
-| 💼 **Job Seeking Application** | React.js · Node.js · Express.js · MongoDB | End-to-end job search platform built on the MERN stack. |
-| 🍔 **Food Delivery Application** | React.js · Context API · Node.js · Express.js · MongoDB · Stripe | Food ordering app with state management and secure payments. |
+- Developed responsive user interfaces using React.js, JavaScript, HTML and CSS.
+- Assisted in building reusable React components.
+- Integrated REST APIs and worked on frontend data handling.
+- Supported debugging, UI improvements and application maintenance.
 
 ---
 
-## 📊 GitHub Stats
+## 🚀 Featured Projects
+
+### 🎓 RecoLearn Portal
+**Angular · TypeScript · REST APIs**
+
+Enterprise learning and assessment platform featuring responsive interfaces, reusable components and API integrations.
+
+### 🎧 Podcast SaaS Platform
+**Next.js · TypeScript · Shadcn/UI · Convex · Clerk · OpenAI**
+
+A full-stack SaaS application featuring authentication, modern UI and AI-powered functionality.
+
+### 💼 Job Seeking Application
+**React.js · Node.js · Express.js · MongoDB**
+
+A MERN-stack application designed to connect job seekers with employment opportunities.
+
+### 🍔 Food Delivery Application
+**React.js · Context API · Node.js · Express.js · MongoDB · Stripe**
+
+A food ordering application with cart management, backend integration and payment functionality.
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AMANSINGHSTM&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Aman's GitHub Stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=AMANSINGHSTM&theme=tokyonight&hide_border=true&date_format=M%20j[%2C%20Y]" alt="GitHub Streak Stats" height="165" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AMANSINGHSTM&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=AMANSINGHSTM&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AMANSINGHSTM&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AMANSINGHSTM&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  I'm always open to new <strong>frontend / Angular opportunities</strong>, collaborations, and interesting conversations.
-</p>
+I'm always interested in connecting with developers, collaborating on meaningful projects and exploring opportunities to grow as a Software Engineer.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/aman-kumar-6b78a524b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/aman-kumar-6b78a524b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/AMANSINGHSTM" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/AMANSINGHSTM">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:amansrgc2021@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
 
 <p align="center">
-  📫 <strong>amansrgc2021@gmail.com</strong> — my inbox is always open.
+  <strong>📧 amansrgc2021@gmail.com</strong>
 </p>
 
 ---
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Thanks%20for%20visiting-⭐-00C7B7?style=for-the-badge&labelColor=0D1117" alt="Thanks for visiting" />
+  <sub>Thanks for visiting my profile! ⭐</sub>
   <br/>
-  <sub>Let's build something great together.</sub>
+  <sub>Building. Learning. Improving. One project at a time.</sub>
 </div>
